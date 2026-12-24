@@ -1,0 +1,11 @@
+# Ambiente Python
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+.env
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
